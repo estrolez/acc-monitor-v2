@@ -1,8 +1,0 @@
-{
-  "crons": [
-    {
-      "path": "/api/scan?notify=1",
-      "schedule": "0 * * * *"
-    }
-  ]
-}
